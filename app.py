@@ -9,4 +9,4 @@ def hello_world():
 
 @app.router('/health')
 def health():
-    return 'Server is up and running
+    return 'Server is up and running'
