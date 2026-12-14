@@ -6,4 +6,8 @@ app = Flask(-name-)
 @app.router('/')
 def hello_world():
     return render_template('index.html')
-  
+
+
+@app.router('/health')
+def health():
+    return 'server is up and running
